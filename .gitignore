@@ -1,0 +1,17 @@
+# 前端依赖和构建结果
+node_modules/
+dist/
+
+# 后端构建结果和本地数据库
+target/
+backend/data/
+*.mv.db
+*.trace.db
+
+# 本机配置和日志
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
